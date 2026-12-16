@@ -24,7 +24,7 @@ End-to-end delivery across modern web (TypeScript, React, Next.js, Three.js, Lea
 ## Professional Experience
 
 - **PT Luwes Inovasi Mandiri** — `Full-Stack Engineer (Web & Mobile)` · *Oct 2026 – Present · Full-time*  
-  Building two location-based products end-to-end across web, backend, and Flutter mobile: a plantation management platform and a flood early-warning system. Driving new modules, UI/UX overhauls, bug fixes, and performance optimization.
+  Building two location-based products end-to-end across web, backend, and Flutter mobile: a plantation management platform and a weather station & flood early-warning system. Driving new modules, UI/UX overhauls, bug fixes, and performance optimization.
 - **Molca Teknologi Nusantara** — `Interactive Software Engineer` · *Jun 2026 – Sep 2026 · Remote Contract*  
   Developed interactive simulation systems and modular gameplay features in C# (Unity) with decoupled component architecture, optimizing runtime memory and frame rendering loops.
 - **PT Lintas Cakra Cipta** — `Software Engineer (Backend & Web Systems)` · *Sep 2025 – Oct 2026 · Full-time*  
@@ -44,9 +44,9 @@ End-to-end delivery across modern web (TypeScript, React, Next.js, Three.js, Lea
 - Built the AI assistant for farmers, discussion forum, notifications/broadcasts, field tracking, and block-level scheduling.
 - Overhauled web and mobile UI/UX for consistency, responsiveness, and smoother daily field workflows.
 
-### 2. Luwes Station — Flood Early Warning & Watershed Monitoring
+### 2. Luwes Station — Weather Station & Flood Early Warning
 **Role:** Full-Stack & Mobile Engineer · `Private / Production` · [Live](https://station.luwesinovasimandiri.com/)
-- Early-warning monitoring platform for hydrological stations, threshold alarms, and watershed mapping across web, backend, and mobile.
+- Weather station and early-warning monitoring platform for hydrological/weather stations, threshold alarms, and watershed mapping across web, backend, and mobile.
 - Built the Flutter mobile app from scratch with smooth 120Hz performance, native camera/GPS workflows, and fast cached maps.
 - Delivered web and API modules including weather catalog, CSV export, station pinpointing, email broadcasts, and PWA support.
 
@@ -62,7 +62,7 @@ End-to-end delivery across modern web (TypeScript, React, Next.js, Three.js, Lea
 - Engineered integer-based stepwise fee calculations with 28/28 Vitest unit tests, bot-filtered click tracking, and 94%+ SEO audit score.
 
 ### Other Projects
-- **Creative 3D Interactive Portfolio** ([Live](https://landing-page-porfolio-one.vercel.app/)) — Scroll-choreographed WebGL/Three.js experience built with Next.js 16, R3F, GSAP, and Lenis.
+- **Creative 3D Interactive Portfolio** ([Live](https://and-dev.pro)) — Scroll-choreographed WebGL/Three.js experience built with Next.js 16, R3F, GSAP, and Lenis.
 - **AI Avatar Unity** ([GitHub](https://github.com/andimuchlas/AI-Avatar-Unity)) — Real-time conversational 3D avatar linking Unity (C#) to a Dockerized STT → LLM → TTS WebSocket pipeline with Oculus LipSync.
 - **Gephyrion** (`Interactive Installation`) — PHP/MySQL web portal synced via WebSockets to multi-projector Unity displays at sub-100ms latency and 60 FPS.
 - **Casanela Villa** ([Live](https://casanelavilla.com/)) — High-concurrency Bun + Hono.js reservation engine with two-way OTA sync (BullMQ) and direct S3 uploads.
@@ -91,7 +91,7 @@ End-to-end delivery across modern web (TypeScript, React, Next.js, Three.js, Lea
 
 <p align="left">
   <a href="https://andi.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-andi.is--a.dev-111111?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
-  <a href="https://landing-page-porfolio-one.vercel.app/"><img src="https://img.shields.io/badge/3D_Portfolio-landing--page-6851FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Creative Portfolio" /></a>
+  <a href="https://and-dev.pro"><img src="https://img.shields.io/badge/3D_Portfolio-landing--page-6851FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Creative Portfolio" /></a>
   <a href="https://www.linkedin.com/in/andimuchlas/"><img src="https://img.shields.io/badge/LinkedIn-andimuchlas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:andimuchlas156@gmail.com"><img src="https://img.shields.io/badge/Email-andimuchlas156%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
