@@ -42,6 +42,7 @@
 <p align="left">
   <a href="https://andi.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-andi.is--a.dev-111111?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://and-dev.pro"><img src="https://img.shields.io/badge/3D_Portfolio-and--dev.pro-6851FF?style=for-the-badge" alt="3D Portfolio" /></a>
+  <a href="https://andi.is-a.dev/cv"><img src="https://img.shields.io/badge/CV-PDF-F05A28?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV (PDF)" /></a>
   <a href="https://www.linkedin.com/in/andimuchlas/"><img src="https://img.shields.io/badge/LinkedIn-andimuchlas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:andimuchlas156@gmail.com"><img src="https://img.shields.io/badge/Email-andimuchlas156%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
