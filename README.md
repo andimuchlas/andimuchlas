@@ -8,7 +8,7 @@
 
 ## Experience
 
-<!-- [HIDE-LUWES] - **PT Luwes Inovasi Mandiri** — Full-Stack Engineer (Web & Mobile) · *2026 – now* -->
+- **PT Luwes Inovasi Mandiri** — Full-Stack Engineer (Web & Mobile) · *2026 – now*
 - **Molca Teknologi Nusantara** — Interactive Software Engineer · *2026*
 - **PT Lintas Cakra Cipta** — Software Engineer (Backend & Web) · *2025 – 2026*
 - **Automata Visual** — Software Engineer (IoT & Interactive) · *2024 – 2025*
@@ -18,6 +18,8 @@
 
 | Project | What | Links |
 | :--- | :--- | :--- |
+| **GoAgri** | Map-based plantation platform — web, backend, Flutter | [Live](https://luwesagri.com/) |
+| **Luwes Station** | Weather station & flood early-warning — web, backend, Flutter | [Live](https://station.luwesinovasimandiri.com/) |
 | **Rajaderek** | Towing dispatch & spatial search, 2.8M POIs, <200ms p95 | [Live](https://rajaderek.com/) |
 | **Casanela Villa** | Booking engine + two-way channel-manager webhooks | [Live](https://casanelavilla.com/) |
 | **Radar Harga** | Marketplace price radar & seller margin calculator | [Live](https://www.radarharga.shop) · [Code](https://github.com/andimuchlas/marketplace-intelligence) |
@@ -25,11 +27,6 @@
 | **LLM Intent Router** | DistilBERT router across model tiers | [Code](https://github.com/andimuchlas/LLM-Intent-Router) |
 | **Tamasa** | Dark-fantasy archive with WebGL cartography | [Live](https://tamasa.and-dev.pro/) |
 | **Locally.** | In-browser PDF & image tools, zero uploads | [Live](https://locally.and-dev.pro/) |
-
-<!-- [HIDE-LUWES] pindahin balik ke atas baris Rajaderek
-| **GoAgri** | Map-based plantation platform — web, backend, Flutter | [Live](https://luwesagri.com/) |
-| **Luwes Station** | Weather station & flood early-warning — web, backend, Flutter | [Live](https://station.luwesinovasimandiri.com/) |
--->
 
 ## Certifications
 
